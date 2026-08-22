@@ -1,0 +1,5 @@
+Filtres avancés : Ajouter des filtres par kilométrage, année minimale, ou type de carburant (Essence, Diesel, Hybride) dans la liste.
+
+Trie de la liste : Ajouter un menu déroulant (DropdownButton) pour trier les véhicules par prix croissant, décroissant ou par année.
+
+Gestion d'état globale : Migrer la logique vers Provider ou Riverpod pour séparer la couche réseau (API) de la vue si l'application grossit.
